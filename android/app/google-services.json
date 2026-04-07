@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "179467570951",
+    "project_id": "gahez-egypt",
+    "storage_bucket": "gahez-egypt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179467570951:android:eca6bf713f2d94d3edbfa2",
+        "android_client_info": {
+          "package_name": "com.example.gahez_egypt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCms0Jhy2c36dl6I5ttCqPbBqkQmPPf6ys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
